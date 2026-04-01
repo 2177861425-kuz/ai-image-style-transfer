@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>AI 图像风格迁移工具</title>
+  <link rel="stylesheet" href="style.css">
+  <!--  TailwindCSS  -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6">
+  <div class="max-w-4xl mx-auto bg-white rounded-lg shadow-lg p-6">
+
+    <!-- ====================== 学号 + 姓名 固定显示（已替换） ====================== -->
+    <div class="text-center text-blue-600 font-bold text-xl mb-4 border-b pb-3">
+      学号：202335020630  姓名：罗远见
+    </div>
+    <!-- =============================================================== -->
+
+    <h1 class="text-3xl font-bold text-center mb-6">🎨 AI 图像风格迁移与增强</h1>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div>
+        <h3 class="font-semibold mb-2">上传图片</h3>
+        <input type="file" id="imageUpload" accept="image/*" class="border w-full p-2 mb-3">
+        <img id="preview" class="w-full rounded border">
+      </div>
+
+      <div>
+        <h3 class="font-semibold mb-2">AI 风格化结果</h3>
+        <canvas id="outputCanvas" class="w-full rounded border"></canvas>
+        <button id="generateBtn" class="bg-blue-500 text-white px-4 py-2 rounded mt-3 w-full">生成风格化图像</button>
+      </div>
+    </div>
+
+    <!-- 可调参数面板 -->
+    <div class="mt-6 p-4 bg-gray-50 rounded">
+      <h3 class="font-semibold mb-2">⚙️ AI 参数调节</h3>
+      <label>风格强度：</label>
+      <input type="range" id="styleStrength" min="0.1" max="2" step="0.1" value="1.0" class="w-full">
+      <span id="strengthValue">1.0</span>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

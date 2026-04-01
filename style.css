@@ -1,0 +1,2 @@
+body { font-family: sans-serif; }
+img, canvas { max-height: 400px; object-fit: contain; }
